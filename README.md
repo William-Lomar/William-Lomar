@@ -1,12 +1,27 @@
-Por três anos, considerando o tempo de estágio, atuei no setor de instrumentação analítica da Ecosoft realizando manutenção, calibração e configuração de estações de monitoramento automático da qualidade do ar o que resultou em grande desenvolvimento pessoal e profissional oferecendo conhecimentos em análise crítica de falhas em equipamentos e como encontrar suas respectivas soluções assim como a automação de processos de aquisição de dados. Após começar a atuar e conhecer o mercado de trabalho comecei a ter interesse em tecnologia e desenvolvimento de software começando assim os estudos em engenharia de software, com o desenvolvimento dos estudos na área recebi a oportunidade de atuar no setor de desenvolvimento da empresa como programador de sistemas em Angular, Express e Ionic.
+# William Lomar
 
-Cursando o 8° Semestre de Engenharia de Software na faculdade Cruzeiro do Sul e estudando desde 2019 através do Pacote Fullstack da plataforma Danki Code e DIO com ênfase em desenvolvimento web. Desenvolvimento de projetos pessoais utilizando as tecnologias HTML, CSS, JavaScript, PHP, Python utilizando banco de dados MySQL(principalmente), mongoDB, Firebase, postgreSQL e conhecimento em desenvolvimento de sistemas utilizando Angular no Front-end, Node com Express no Back-end e Ionic no mobile.
+**Engenheiro de Software Full Stack Sênior · Tech Lead** · Vila Velha/ES
 
-Site desenvolvido em projeto free-lancer: https://iarapires.com.br/
+Criei do zero o setor de TI de uma editora de tecnologia educacional, onde hoje
+lidero o time de desenvolvimento e a arquitetura dos sistemas. Antes de programar,
+fui técnico de instrumentação: fazia manutenção nas estações de monitoramento da
+qualidade do ar cujos sistemas depois passei a desenvolver.
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=William-Lomar&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
+- **No dia a dia:** NestJS, Angular, PostgreSQL, Prisma, Docker e monorepo com Turborepo
+- **IA aplicada:** Claude Code com skills e subagentes de revisão de código, RAG com
+  LangChain e pgvector, avaliação de prompts com LangSmith
+- **Estudando:** MBA em Engenharia de Software com IA (Full Cycle)
 
-<!---
-William-Lomar/William-Lomar is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+A maior parte do meu código está em repositórios privados da empresa. Aqui ficam
+meus estudos e projetos pessoais.
+
+## Projetos em destaque
+
+| Projeto | O que é | Stack |
+|---|---|---|
+| [Busca semântica com RAG](https://github.com/William-Lomar/mba-ia-desafio-ingestao-busca) | Ingestão de PDF em banco vetorial e chat que responde só com o conteúdo do documento | Python · LangChain · PostgreSQL + pgvector · OpenAI |
+| [Avaliação de prompts](https://github.com/William-Lomar/mba-ia-pull-evaluation-prompt) | Otimização de um prompt (bug → user story) com few-shot e CoT, medida com 5 métricas no LangSmith (em andamento) | Python · LangChain · LangSmith |
+
+## Contato
+
+[LinkedIn](https://www.linkedin.com/in/william-lomar/)
