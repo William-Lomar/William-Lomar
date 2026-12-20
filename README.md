@@ -20,7 +20,7 @@ meus estudos e projetos pessoais.
 | Projeto | O que é | Stack |
 |---|---|---|
 | [Busca semântica com RAG](https://github.com/William-Lomar/mba-ia-desafio-ingestao-busca) | Ingestão de PDF em banco vetorial e chat que responde só com o conteúdo do documento | Python · LangChain · PostgreSQL + pgvector · OpenAI |
-| [Avaliação de prompts](https://github.com/William-Lomar/mba-ia-pull-evaluation-prompt) | Otimização de um prompt (bug → user story) com few-shot e CoT, medida com 5 métricas no LangSmith (em andamento) | Python · LangChain · LangSmith |
+| [Avaliação de prompts](https://github.com/William-Lomar/mba-ia-pull-evaluation-prompt) | Otimização de um prompt (bug → user story) com few-shot e CoT até atingir a meta de 0,80 nas 5 métricas, medidas no LangSmith | Python · LangChain · LangSmith |
 | [Painel de partidas com IA e MCP](https://github.com/William-Lomar/appLol) · [acessar o app](https://lol-painel.vercel.app) | Painel que consome a API de dados de um jogo, com análise de partidas por IA, memória do jogador e servidor MCP para agentes como o Claude Code (acesso com login) | Next.js · TypeScript · PostgreSQL · AI SDK · MCP |
 
 ## Contato
